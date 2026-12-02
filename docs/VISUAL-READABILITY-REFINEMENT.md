@@ -34,8 +34,21 @@ This uses the actual client and CSS with synthetic in-memory responses. A tempor
 
 Browser control is unavailable in this chat. The [Sites workflow](skill://plugin_connector_1p_689987207de08191979cf68eca2941c6/sites/SKILL.md) says, “If `cua_repl.js` is unavailable, skip browser QA: do not start a preview server, install a browser, or improvise another browser-control path.” Native visual acceptance therefore remains with the owner on the existing private preview. No screenshot or native-browser pass is claimed.
 
-Production build passed. The existing complete regression suite passed **137 tests, zero failures and zero skips**, including upgrade compatibility, encrypted recovery, the full 68-step journey, selection controls, photo handling, confirmation/inheritance and PDF exports. The unchanged hashed-asset release workflow will verify that hosted CSS matches the built CSS after publication.
+Production build passed. The existing complete regression suite passed **137 tests, zero failures and zero skips**, including upgrade compatibility, encrypted recovery, the full 68-step journey, selection controls, photo handling, confirmation/inheritance and PDF exports. The compiled client was compared with the accepted version 3 client: its only byte-level difference is the embedded release identifier.
 
 ## Publication boundary
 
-Only https://inherfashion-integration-review.fabulousloon.chatgpt.site is authorized for this update. The original version 4 Site, customer records, photographs and both access policies remain outside the change. Publication results will be recorded after the private update succeeds.
+The existing owner-private integration preview was updated successfully:
+
+**https://inherfashion-integration-review.fabulousloon.chatgpt.site**
+
+- Integration preview version: **4**, separate from the original version 4 Site.
+- Application source: `f4fa8bb87b14a18490309ca930dc78f5dcb140e5`.
+- Published source: `dc6ff1034500872491d4c24ad2b95d492a2470e6`.
+- Deployment: `appgdep_6b100ffcd6e881918c858e997510c748`, `succeeded`.
+- Release ID: `cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80`.
+- Actual hosted CSS SHA-256: `6726a49e847737c6bdb6eeff20e4e97ba3d017327e63533a7fa429b052450435`, matching the tested CSS.
+- Actual hosted HTML, release metadata, JavaScript and CSS agree. Hashed assets retain immutable private caching; fixed aliases remain `no-store`; previous-hash redirects still work.
+- Both access policies match their pre-publication values: revision 1, one allowed owner and zero external visitors. The original Site remains on its unchanged version 4.
+
+No customer-record or photograph writes were performed. Authentication/payment settings and database structures were unchanged. Save existing work and use the existing safe update action or reload normally to load the stylesheet. Final native mobile/desktop visual approval remains with the owner; the browser-verification limit above still applies.
