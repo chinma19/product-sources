@@ -1,18 +1,21 @@
 /* Approved editorial system around the existing authenticated workbook controls.
    The response schema, scoring and exports are not defined by this stylesheet. */
 :root {
-  --ivory: #f4f0e9;
+  --ivory: #f7f5f0;
   --white: #fffdf9;
-  --oat: #e9e1d6;
+  --oat: #eeebe5;
   --taupe: #b7a696;
-  --brown: #3f342d;
-  --ink: #3f342d;
-  --stone: #d8d0c6;
-  --muted: #75695e;
+  --brown: #80634f;
+  --ink: #30332f;
+  --stone: #deded6;
+  --muted: #68665f;
+  --green: #49634e;
   --paper: var(--white);
   --canvas: var(--ivory);
   --line: var(--stone);
-  --accent: #866a52;
+  --accent: var(--brown);
+  --control-line: #8d8c82;
+  --selected-surface: #eeebe5;
   --serif: var(--display);
   --sans: var(--body);
 }
@@ -379,4 +382,136 @@
 }
 @media (prefers-reduced-motion: reduce) {
   #app .editorial-chapter-toggle { transition: none; }
+}
+
+/* One presentation layer for the existing workbook. Charcoal carries meaning;
+   warm grey supports it; brown marks actions/brand; sage indicates saved state.
+   Controls, disclosure state, manuscript markup and the response model stay intact. */
+#app .step-main > h1,
+#app .editorial-journey-heading h1,
+#app .editorial-section-heading > h2,
+#app .editorial-chapter-name > span,
+#app .compass-main > h1,
+#app .evidence-main > h1,
+#app .editorial-blueprint :is(h1, h2, h3, h4),
+#app .editorial-exercise-evidence,
+#app .editorial-evidence-gallery,
+#app .editorial-reference-drawer,
+#app .editorial-evidence-viewer { color: var(--ink); }
+#app .eyebrow, #app .brand, #app .editorial-chapter-toggle { color: var(--brown); }
+#app .brand span { color: var(--muted); font-size: .75rem; }
+#app .step-topline, #app .step-intro, #app .field-note,
+#app .context-note, #app .transfer-note, #app .completion-note,
+#app .editorial-evidence-instruction, #app .editorial-evidence-choice-note { color: var(--muted); }
+
+/* A readable ladder: publication title, section, question, guidance, metadata. */
+#app .editorial-exercise .editorial-exercise-section > .editorial-section-title {
+  font-family: var(--display);
+  font-size: 1.625rem;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 0 0 1.25rem;
+}
+#app .editorial-exercise-section > p[data-source-line] {
+  max-width: 66ch;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+#app .editorial-exercise-section > h3[data-source-line] {
+  font-family: var(--body);
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .03em;
+  color: var(--ink);
+  margin: 1.5rem 0 .75rem;
+}
+#app .editorial-exercise .response > label,
+#app .editorial-exercise .response > fieldset > legend,
+#app .compass-main .response > label,
+#app .compass-main .response > fieldset > legend {
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+#app .editorial-exercise .matrix-row > legend {
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--ink);
+}
+#app .editorial-exercise .response { border: 0; padding-bottom: 0; margin-bottom: 2rem; }
+#app .editorial-exercise .editorial-exercise-section { padding-block: 1.75rem; }
+#app .editorial-exercise-section + .editorial-exercise-section { border-top: 1px solid var(--line); }
+
+/* Quiet information surfaces; visible boundaries belong to answer controls. */
+#app :is(input[type=text], input[type=number], textarea, select) {
+  color: var(--ink);
+  background-color: var(--paper);
+  border-color: var(--control-line);
+  line-height: 1.6;
+}
+#app :is(input, textarea)::placeholder { color: var(--muted); opacity: 1; }
+#app .check-option { color: var(--ink); background: var(--paper); }
+#app .check-option:has(input:checked) { background: var(--selected-surface); border-color: var(--brown); }
+#app .rating-options > label > span,
+#app .scale-options > label > span { color: var(--ink); background: var(--paper); border-color: var(--control-line); }
+#app .rating-options input:checked + span,
+#app .scale-options input:checked + span { background: var(--selected-surface); color: var(--ink); border-color: var(--brown); font-weight: 600; }
+#app .scale-options { background: var(--canvas); border: 0; }
+#app .discoveries-panel { border: 0; border-block: 1px solid var(--line); background: var(--canvas); padding: .5rem 1rem 1rem; margin-block: 1.5rem 2rem; }
+#app .discovery-record { border: 0; background: transparent; }
+#app .discovery-record h3 { color: var(--muted); font-size: .875rem; font-weight: 500; margin-bottom: .5rem; }
+#app .discoveries-panel .recorded-answer { color: var(--ink); font-size: 1rem; line-height: 1.7; }
+#app .editorial-section-heading > p { font-size: 1rem; line-height: 1.7; color: var(--muted); }
+#app .source-preview { border: 0; background: var(--canvas); color: var(--muted); }
+#app .source-preview > span, #app .source-preview > a { font-size: .875rem; }
+#app .editorial-field .answer-provenance,
+#app .editorial-blueprint .answer-provenance { color: var(--muted); font-size: .875rem; line-height: 1.65; }
+#app .editorial-evidence-gallery { border: 0; border-block: 1px solid var(--line); background: var(--canvas); }
+#app .editorial-evidence-gallery > summary > span { font-size: 1.5rem; line-height: 1.25; }
+#app .editorial-evidence-collection-heading { border: 0; }
+#app .editorial-reference-drawer > h2, #app .editorial-evidence-viewer > h2 { font-size: 2rem; line-height: 1.2; }
+#app .editorial-dialog .annotation-form fieldset { border: 0; padding: 0; }
+#app .editorial-dialog .annotation-form label { font-weight: 500; color: var(--ink); }
+#app .editorial-blueprint .editorial-reference-publication { border: 0; padding-inline: 0; }
+#app .blueprint-output { --result-ink: var(--ink); --result-muted: var(--muted); --result-rule: var(--line); }
+#app .editorial-blueprint .result-field-heading h3 { font-family: var(--body); font-size: .9375rem; font-weight: 600; color: var(--ink); }
+#app .editorial-blueprint .binding-review,
+#app .editorial-blueprint .blueprint-gap-guidance { border: 0; border-inline-start: 2px solid var(--control-line); background: var(--canvas); color: var(--ink); padding: .875rem 1rem; }
+
+/* Existing navigation and actions remain in place, with a clearer reading order. */
+#app .editorial-section-nav { border: 0; border-bottom: 1px solid var(--line); gap: 0 1rem; padding: 0 0 .75rem; margin-block: 1.5rem; }
+#app .editorial-section-nav button { border: 0; background: transparent; color: var(--brown); font-weight: 500; padding-inline: .25rem; }
+#app .chapter-switcher [aria-current=location],
+#app .journey-nav a[aria-current=step] { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+#app .topbar > nav > a { color: var(--ink); font-weight: 500; }
+#app .account, #app #save-status, #app .account > a { font-size: .875rem; line-height: 1.5; }
+#app #save-status[data-status=saved] { color: var(--green); }
+#app .step-actions { border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: 1.5rem; }
+#app .step-actions > .button { min-height: 48px; font-size: 1rem; }
+#app .button:hover { opacity: 1; filter: brightness(.92); }
+#app .editorial-overall-progress progress { accent-color: var(--green); }
+#app .editorial-overall-progress progress::-webkit-progress-value { background: var(--green); }
+#app .editorial-overall-progress progress::-moz-progress-bar { background: var(--green); }
+
+@media (max-width: 760px) {
+  #app .step-main { padding: 1.75rem 1.25rem 3rem; }
+  #app .editorial-exercise .editorial-exercise-section { padding-block: 1.5rem; }
+  #app .editorial-exercise .editorial-exercise-section > .editorial-section-title { font-size: 1.5rem; }
+  #app .editorial-exercise .response { margin-bottom: 1.75rem; }
+  #app .chapter-switcher { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; gap: 1.25rem; padding-block: .25rem .75rem; scrollbar-width: thin; }
+  #app .chapter-switcher > a { flex: 0 0 auto; white-space: nowrap; }
+  #app .editorial-evidence-gallery > summary > span { font-size: 1.375rem; }
+  #app .editorial-evidence-gallery > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem .75rem; padding-inline: 1rem; }
+  #app .editorial-evidence-gallery > summary > small { grid-column: 1; }
+  #app .editorial-evidence-gallery > summary::after { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  #app .editorial-evidence-gallery-body { padding-inline: 1rem; }
+  #app .editorial-reference-drawer > h2, #app .editorial-evidence-viewer > h2 { font-size: 1.75rem; }
+  #app .editorial-blueprint .editorial-reference-publication { padding-block: 1.5rem; }
 }

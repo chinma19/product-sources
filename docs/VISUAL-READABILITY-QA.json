@@ -1,0 +1,524 @@
+{
+  "scope": "Temporary read-only CSS inspection. Actual source client rendered in HappyDOM with synthetic in-memory responses. No live network/customer writes; no product edits.",
+  "limitations": [
+    "HappyDOM is not a native browser and reports zero layout geometry. This cannot verify overflow, actual font rendering, clipping, screenshots, touch ergonomics or onscreen keyboards.",
+    "Temporary inspection styles normalize @media( to @media ( because HappyDOM otherwise drops valid no-whitespace media rules. This preserves CSS meaning; no source file is changed.",
+    "Computed style and mathematical contrast checks inspect declarations. Image pixels, native select menus and gradients still require visual review."
+  ],
+  "widths": [
+    360,
+    390,
+    430,
+    768,
+    1280
+  ],
+  "styles": [
+    {
+      "file": "blueprint-view.css",
+      "sha256": "700f98f650ea5adbdc411a61ae97f66aa016da05b77431a018cf3fdbf72526a8",
+      "bytes": 6562
+    },
+    {
+      "file": "styles.css",
+      "sha256": "75c79560a7367c62bcb03143d300a482d9c0948e1878cefb3728dac308d14b9e",
+      "bytes": 26217
+    },
+    {
+      "file": "editorial.css",
+      "sha256": "2263e8c956464b24ba760f9ca1c093eb5e25713c782bdb763612d8f80fdaea2c",
+      "bytes": 14411
+    },
+    {
+      "file": "editorial-evidence.css",
+      "sha256": "c94795aea19c7e3a8ad62d9a1ec41ae99ca2e967848727a2ffe0eb111280244d",
+      "bytes": 9222
+    },
+    {
+      "file": "editorial-system.css",
+      "sha256": "69343a91098aae49156c9008c1cce5369dbdd332a26717c6520b9e7c8223e346",
+      "bytes": 36339
+    },
+    {
+      "file": "editorial-blueprint.css",
+      "sha256": "10bd7818e822128c1e0bb79337fdf8de4467d1a03bb7a54d88acab8bf63b40b8",
+      "bytes": 33188
+    },
+    {
+      "file": "editorial-overlay.css",
+      "sha256": "f17c1b9d235a7d24856bd64102ee6e5200cee1cb503faf82359b049d3d517cff",
+      "bytes": 3432
+    }
+  ],
+  "summary": {
+    "cases": 35,
+    "errors": 0,
+    "typographyFailures": 0,
+    "textContrastFailures": 0,
+    "tokenContrastFailures": 0,
+    "nativeBrowserGeometryVerified": false
+  },
+  "date": "2026-12-02",
+  "sourceStylesheet": "client/editorial-system.css",
+  "cases": [
+    {
+      "screen": "journey",
+      "width": 360,
+      "minimumPxByRole": {
+        "journey-introduction": 16,
+        "journey-resume-prose": 16,
+        "journey-section-prose": 16,
+        "journey-chapter-label": 27
+      },
+      "typographyElementsChecked": 8,
+      "textElementsChecked": 53,
+      "passed": true
+    },
+    {
+      "screen": "step-12",
+      "width": 360,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 116,
+      "passed": true
+    },
+    {
+      "screen": "step-38",
+      "width": 360,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 61,
+      "passed": true
+    },
+    {
+      "screen": "step-68",
+      "width": 360,
+      "minimumPxByRole": {
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 134,
+      "passed": true
+    },
+    {
+      "screen": "blueprint",
+      "width": 360,
+      "minimumPxByRole": {
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 29,
+      "textElementsChecked": 115,
+      "passed": true
+    },
+    {
+      "screen": "blueprint-editor",
+      "width": 360,
+      "minimumPxByRole": {
+        "question-label": 16,
+        "blueprint-answer": 16,
+        "blueprint-label": 14,
+        "control-input": 16,
+        "editor-question": 16
+      },
+      "typographyElementsChecked": 32,
+      "textElementsChecked": 130,
+      "passed": true
+    },
+    {
+      "screen": "compass",
+      "width": 360,
+      "minimumPxByRole": {
+        "question-label": 17,
+        "compass-question": 16,
+        "compass-description": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 30,
+      "passed": true
+    },
+    {
+      "screen": "journey",
+      "width": 390,
+      "minimumPxByRole": {
+        "journey-introduction": 16,
+        "journey-resume-prose": 16,
+        "journey-section-prose": 16,
+        "journey-chapter-label": 27
+      },
+      "typographyElementsChecked": 8,
+      "textElementsChecked": 55,
+      "passed": true
+    },
+    {
+      "screen": "step-12",
+      "width": 390,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 116,
+      "passed": true
+    },
+    {
+      "screen": "step-38",
+      "width": 390,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 61,
+      "passed": true
+    },
+    {
+      "screen": "step-68",
+      "width": 390,
+      "minimumPxByRole": {
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 134,
+      "passed": true
+    },
+    {
+      "screen": "blueprint",
+      "width": 390,
+      "minimumPxByRole": {
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 29,
+      "textElementsChecked": 115,
+      "passed": true
+    },
+    {
+      "screen": "blueprint-editor",
+      "width": 390,
+      "minimumPxByRole": {
+        "question-label": 16,
+        "blueprint-answer": 16,
+        "blueprint-label": 14,
+        "control-input": 16,
+        "editor-question": 16
+      },
+      "typographyElementsChecked": 32,
+      "textElementsChecked": 130,
+      "passed": true
+    },
+    {
+      "screen": "compass",
+      "width": 390,
+      "minimumPxByRole": {
+        "question-label": 17,
+        "compass-question": 16,
+        "compass-description": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 30,
+      "passed": true
+    },
+    {
+      "screen": "journey",
+      "width": 430,
+      "minimumPxByRole": {
+        "journey-introduction": 16,
+        "journey-resume-prose": 16,
+        "journey-section-prose": 16,
+        "journey-chapter-label": 27
+      },
+      "typographyElementsChecked": 8,
+      "textElementsChecked": 55,
+      "passed": true
+    },
+    {
+      "screen": "step-12",
+      "width": 430,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 116,
+      "passed": true
+    },
+    {
+      "screen": "step-38",
+      "width": 430,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 61,
+      "passed": true
+    },
+    {
+      "screen": "step-68",
+      "width": 430,
+      "minimumPxByRole": {
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 134,
+      "passed": true
+    },
+    {
+      "screen": "blueprint",
+      "width": 430,
+      "minimumPxByRole": {
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 29,
+      "textElementsChecked": 115,
+      "passed": true
+    },
+    {
+      "screen": "blueprint-editor",
+      "width": 430,
+      "minimumPxByRole": {
+        "question-label": 16,
+        "blueprint-answer": 16,
+        "blueprint-label": 14,
+        "control-input": 16,
+        "editor-question": 16
+      },
+      "typographyElementsChecked": 32,
+      "textElementsChecked": 130,
+      "passed": true
+    },
+    {
+      "screen": "compass",
+      "width": 430,
+      "minimumPxByRole": {
+        "question-label": 17,
+        "compass-question": 16,
+        "compass-description": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 30,
+      "passed": true
+    },
+    {
+      "screen": "journey",
+      "width": 768,
+      "minimumPxByRole": {
+        "journey-introduction": 16,
+        "journey-resume-prose": 16,
+        "journey-section-prose": 16,
+        "journey-chapter-label": 29
+      },
+      "typographyElementsChecked": 8,
+      "textElementsChecked": 57,
+      "passed": true
+    },
+    {
+      "screen": "step-12",
+      "width": 768,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 140,
+      "passed": true
+    },
+    {
+      "screen": "step-38",
+      "width": 768,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 85,
+      "passed": true
+    },
+    {
+      "screen": "step-68",
+      "width": 768,
+      "minimumPxByRole": {
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 162,
+      "passed": true
+    },
+    {
+      "screen": "blueprint",
+      "width": 768,
+      "minimumPxByRole": {
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 29,
+      "textElementsChecked": 121,
+      "passed": true
+    },
+    {
+      "screen": "blueprint-editor",
+      "width": 768,
+      "minimumPxByRole": {
+        "question-label": 16,
+        "blueprint-answer": 16,
+        "blueprint-label": 14,
+        "control-input": 16,
+        "editor-question": 16
+      },
+      "typographyElementsChecked": 32,
+      "textElementsChecked": 136,
+      "passed": true
+    },
+    {
+      "screen": "compass",
+      "width": 768,
+      "minimumPxByRole": {
+        "question-label": 17,
+        "compass-question": 16,
+        "compass-description": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 32,
+      "passed": true
+    },
+    {
+      "screen": "journey",
+      "width": 1280,
+      "minimumPxByRole": {
+        "journey-introduction": 16,
+        "journey-resume-prose": 16,
+        "journey-section-prose": 16,
+        "journey-chapter-label": 29
+      },
+      "typographyElementsChecked": 8,
+      "textElementsChecked": 57,
+      "passed": true
+    },
+    {
+      "screen": "step-12",
+      "width": 1280,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 140,
+      "passed": true
+    },
+    {
+      "screen": "step-38",
+      "width": 1280,
+      "minimumPxByRole": {
+        "exercise-source-prose": 16,
+        "question-label": 17,
+        "choice-label": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 85,
+      "passed": true
+    },
+    {
+      "screen": "step-68",
+      "width": 1280,
+      "minimumPxByRole": {
+        "saved-answer": 16,
+        "context-supporting-label": 14,
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 33,
+      "textElementsChecked": 162,
+      "passed": true
+    },
+    {
+      "screen": "blueprint",
+      "width": 1280,
+      "minimumPxByRole": {
+        "blueprint-answer": 16,
+        "blueprint-label": 14
+      },
+      "typographyElementsChecked": 29,
+      "textElementsChecked": 121,
+      "passed": true
+    },
+    {
+      "screen": "blueprint-editor",
+      "width": 1280,
+      "minimumPxByRole": {
+        "question-label": 16,
+        "blueprint-answer": 16,
+        "blueprint-label": 14,
+        "control-input": 16,
+        "editor-question": 16
+      },
+      "typographyElementsChecked": 32,
+      "textElementsChecked": 136,
+      "passed": true
+    },
+    {
+      "screen": "compass",
+      "width": 1280,
+      "minimumPxByRole": {
+        "question-label": 17,
+        "compass-question": 16,
+        "compass-description": 16,
+        "control-input": 16
+      },
+      "typographyElementsChecked": 19,
+      "textElementsChecked": 32,
+      "passed": true
+    }
+  ]
+}
