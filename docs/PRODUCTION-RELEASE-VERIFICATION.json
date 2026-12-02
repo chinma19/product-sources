@@ -1,0 +1,132 @@
+{
+  "status": "passed-with-stated-verification-limits",
+  "deployedAt": "2026-12-02T22:50:22.523557+00:00",
+  "projectId": "appgprj_6afa9195551481919741c9b0e12d0878",
+  "productionUrl": "https://inherfashion-personal-style-blueprint.fabulousloon.chatgpt.site",
+  "versionNumber": 5,
+  "savedVersionId": "appgprj_6afa9195551481919741c9b0e12d0878~appgver_0f00fbcb86c48191b98ed20470b3cf60",
+  "sourceCommit": "98418bc55cb86eb5feaaa746b781514a8e8a5046",
+  "deploymentId": "appgdep_6b10a09f405c819184874fee7df02260",
+  "applicationSourceCommit": "f4fa8bb87b14a18490309ca930dc78f5dcb140e5",
+  "approvedPreviewSourceCommit": "dc6ff1034500872491d4c24ad2b95d492a2470e6",
+  "releaseId": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+  "selectionProtocol": 2,
+  "artifact": {
+    "localArchiveSHA256": "525a148598696ef2eb0d68adcd5c966c5afc5805d1e4e6c2d495b01389c72836",
+    "nativeArchive": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000395c8246ab65af27a1b80ccd",
+      "content_hash": "sha256:e3654fecc8174bf185edccf3c5574af9199d04f83a7fb8d94aec5edce84d1bad",
+      "size_bytes": 5242880,
+      "file_count": 7
+    },
+    "workerSHA256": "befb5467374f52c536ed4966f00be0319d47af58c17d3f68feaff498f45e3efc",
+    "workerIsByteIdenticalToApprovedArtifact": true
+  },
+  "configuration": {
+    "siteIdentityUnchanged": true,
+    "urlUnchanged": true,
+    "authenticationClientUnchanged": true,
+    "accessPolicyUnchanged": true,
+    "accessMode": "custom",
+    "accessPolicyRevision": 1,
+    "allowedUsers": 1,
+    "allowedGroups": 0,
+    "externalVisitorCount": 0,
+    "runtimeEnvironmentUnchanged": true,
+    "runtimeEnvironmentRevision": 0,
+    "runtimeEntryCount": 0,
+    "databaseOverviewUnchanged": true,
+    "siteScopedDatabaseBinding": "DB",
+    "siteScopedPhotoBinding": "BUCKET",
+    "migrationsByteIdentical": true,
+    "newMigrations": false,
+    "applicationEntitlementAndPaymentConfigurationUnchanged": true
+  },
+  "data": [
+    {
+      "table": "progress",
+      "recordCount": 1,
+      "projectedRowsIdentical": true,
+      "hasMore": false,
+      "projection": {
+        "truncated": true,
+        "truncated_values": 1,
+        "omitted_columns": 0,
+        "omitted_rows": 0,
+        "next_offset": null
+      }
+    },
+    {
+      "table": "evidence",
+      "recordCount": 21,
+      "projectedRowsIdentical": true,
+      "hasMore": false,
+      "projection": {
+        "truncated": false,
+        "truncated_values": 0,
+        "omitted_columns": 0,
+        "omitted_rows": 0,
+        "next_offset": null
+      }
+    },
+    {
+      "table": "entitlements",
+      "recordCount": 0,
+      "projectedRowsIdentical": true,
+      "hasMore": false,
+      "projection": {
+        "truncated": false,
+        "truncated_values": 0,
+        "omitted_columns": 0,
+        "omitted_rows": 0,
+        "next_offset": null
+      }
+    }
+  ],
+  "preview": {
+    "url": "https://inherfashion-integration-review.fabulousloon.chatgpt.site",
+    "versionNumber": 4,
+    "authenticationUnchanged": true,
+    "accessPolicyUnchanged": true,
+    "deploymentUnchanged": true,
+    "sourceCommit": "dc6ff1034500872491d4c24ad2b95d492a2470e6",
+    "deploymentId": "appgdep_6b100ffcd6e881918c858e997510c748",
+    "runtimeEnvironmentUnchanged": true
+  },
+  "tests": {
+    "fullRegression": {
+      "passed": 137,
+      "failed": 0,
+      "skipped": 0,
+      "scope": "Approved source checkout; relevant integration suites use the pinned Worker, while other suites bundle approved source in memory."
+    },
+    "isolatedUpgradeAndCodeRollback": {
+      "passed": 15,
+      "failed": 0,
+      "scope": "Exact supplied old and approved Worker/client artifacts with isolated synthetic D1/R2."
+    },
+    "hostedHtmlJavaScriptCssByteIdenticalToApprovedPreview": true,
+    "hostedVersionAndAssetCacheHeadersVerified": true,
+    "legacyAssetAliasesAndOldHashRedirectsVerified": true,
+    "unauthenticatedHtmlStatus": 401,
+    "unauthenticatedVersionStatus": 401,
+    "customerWritesPerformed": false
+  },
+  "rollback": {
+    "versionNumber": 4,
+    "savedVersionId": "appgprj_6afa9195551481919741c9b0e12d0878~appgver_72feee0b42408191969c7ee55b69b674",
+    "sourceCommit": "9e9a76831aa179f84a5680cb2ece06512e935aca",
+    "checkpointNativeSaveOnlyValidated": true,
+    "nativeRollbackExecuted": false,
+    "codeOnlyRollbackSyntheticDataValidated": true,
+    "dataResetRequired": false
+  },
+  "limitations": [
+    "Live progress.document is truncated by the read-only database tool. Visible row fields and revision are unchanged; no exhaustive full-answer hash was available.",
+    "Live private photo bytes and provider physical storage identifiers are not exposed by these supported reads. All 21 complete evidence metadata records/object keys are unchanged; synthetic R2 bytes were verified separately.",
+    "Service access verifies hosted assets, not customer gateway sign-in. Native browser sign-in, OS photo picker/downloads and a live customer journey were not performed during rollout.",
+    "Native Site rollback was not executed on production. Isolated code rollback retained the new client; reloading the old v4 frontend with unreadable protected ciphertext is not established safe. Avoid forced reloads and retain recovery data.",
+    "External merchant/payment-provider account state is outside the exposed Site configuration. No payment operation or entitlement change was performed."
+  ]
+}

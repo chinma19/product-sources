@@ -1,0 +1,128 @@
+{
+  "scope": "Exact supplied local old-v4 and candidate Worker artifacts. Same temporary persisted Miniflare D1/R2 across upgrade and code rollback. Synthetic owner and image only. Actual embedded old client and accepted preview client execute in HappyDOM, never a native browser or hosted customer account.",
+  "limitations": [
+    "Old local package archive identity is reported separately from native saved-source archive identity; a container hash is not proof of native artifact identity.",
+    "Code-only rollback keeps the new client loaded. The old client is not safe for unreadable recovery ciphertext; that behavior is not made safe or claimed safe by this probe.",
+    "No native Site rollback, gateway authentication, OS picker/download or browser geometry verification is performed."
+  ],
+  "checks": [
+    {
+      "name": "All three existing migration files are byte-identical",
+      "pass": true
+    },
+    {
+      "name": "Original image bytes and annotations are private",
+      "pass": true
+    },
+    {
+      "name": "Embedded original client bytes match the actual production HTTP snapshot",
+      "pass": true
+    },
+    {
+      "name": "Supplied original production client has legacy checkbox controls",
+      "pass": true
+    },
+    {
+      "name": "Readable original recovery retains both choices and all Compass fields",
+      "pass": true
+    },
+    {
+      "name": "Already-loaded old client saves its complete mixed patch after upgrade",
+      "pass": true
+    },
+    {
+      "name": "New client displays old conflicting choices without choosing or discarding one",
+      "pass": true
+    },
+    {
+      "name": "Explicit legacy recovery keeps confirmed wording, deliberate overrides and mixed saved answers",
+      "pass": true
+    },
+    {
+      "name": "New-client pending recovery is readable before code rollback",
+      "pass": true
+    },
+    {
+      "name": "Code rollback initially reads every candidate-era answer and binding unchanged",
+      "pass": true
+    },
+    {
+      "name": "Already-loaded new client flushes safely to old Worker without forced reload",
+      "pass": true
+    },
+    {
+      "name": "Original private evidence rows remain byte-for-byte unchanged across upgrade and rollback",
+      "pass": true
+    },
+    {
+      "name": "Original private R2 image bytes retain the same SHA-256",
+      "pass": true
+    },
+    {
+      "name": "Old rollback Worker still exports both PDF views",
+      "pass": true
+    },
+    {
+      "name": "Final export retains all deliberate overrides and confirmation snapshots",
+      "pass": true
+    }
+  ],
+  "requests": [
+    {
+      "client": "actual-old-production-client",
+      "worker": "approved-production-candidate",
+      "status": 200,
+      "protocol": null,
+      "answerIds": [
+        "p38.choices1",
+        "compass.item",
+        "compass.notes",
+        "compass.scores"
+      ],
+      "restoredSelectionIds": []
+    },
+    {
+      "client": "accepted-current-client",
+      "worker": "approved-production-candidate",
+      "status": 200,
+      "protocol": "2",
+      "answerIds": [
+        "p38.choices1",
+        "compass.item",
+        "compass.notes",
+        "compass.scores"
+      ],
+      "restoredSelectionIds": [
+        "p38.choices1"
+      ]
+    },
+    {
+      "client": "accepted-current-client",
+      "worker": "code-only-old-worker-rollback",
+      "status": 200,
+      "protocol": "2",
+      "answerIds": [
+        "compass.item",
+        "compass.notes",
+        "compass.scores"
+      ],
+      "restoredSelectionIds": []
+    }
+  ],
+  "artifacts": {
+    "oldWorkerSHA256": "9db237353626f5f0f197b2d2c2a4f79bf6ba0d97fe234e3d5eaa7e31c197d98a",
+    "candidateWorkerSHA256": "befb5467374f52c536ed4966f00be0319d47af58c17d3f68feaff498f45e3efc",
+    "acceptedClientSHA256": "d431e9b783383764c575c68a28f2764fb03b41491d5b182fdf967e13c476213d",
+    "oldEmbeddedClientSHA256": "a9ced73d7032c4a51fa92be4809822bda2ee61ea1547dcc3c81ca242e8514354",
+    "oldWorkerUnchanged": true,
+    "candidateWorkerUnchanged": true
+  },
+  "runtime": "code-only-old-worker-rollback",
+  "summary": {
+    "passed": 15,
+    "failed": 0,
+    "sameStorageAcrossVersions": true,
+    "hostedCustomerWrites": false,
+    "nativeBrowserVerified": false
+  }
+}

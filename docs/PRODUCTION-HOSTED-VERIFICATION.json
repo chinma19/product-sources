@@ -1,0 +1,142 @@
+{
+  "release": {
+    "releaseId": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+    "selectionProtocol": 2,
+    "assets": {
+      "script": {
+        "path": "/assets/app-H76SFBYB.js",
+        "sha256": "d431e9b783383764c575c68a28f2764fb03b41491d5b182fdf967e13c476213d"
+      },
+      "stylesheet": {
+        "path": "/assets/app-IINOLC3X.css",
+        "sha256": "6726a49e847737c6bdb6eeff20e4e97ba3d017327e63533a7fa429b052450435"
+      }
+    }
+  },
+  "observations": [
+    {
+      "path": "/api/version",
+      "status": 200,
+      "bytes": 358,
+      "sha256": "0d9172f496064f19171452b4dc57adbd9f24e23c995847530e7ddc4a7b16c2b4",
+      "headers": {
+        "Content-Type": "application/json",
+        "Cache-Control": "private, no-store",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": null
+      }
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 853,
+      "sha256": "dc0160ffe8981bb82e497f5ad05b170eccf7ea54cd44e95da73747073b4ae94e",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "private, no-store",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": null
+      }
+    },
+    {
+      "path": "/assets/app-H76SFBYB.js",
+      "status": 200,
+      "bytes": 496722,
+      "sha256": "d431e9b783383764c575c68a28f2764fb03b41491d5b182fdf967e13c476213d",
+      "headers": {
+        "Content-Type": "text/javascript; charset=utf-8",
+        "Cache-Control": "private, max-age=31536000, immutable",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": null
+      }
+    },
+    {
+      "path": "/assets/app.js",
+      "status": 200,
+      "bytes": 496722,
+      "sha256": "d431e9b783383764c575c68a28f2764fb03b41491d5b182fdf967e13c476213d",
+      "headers": {
+        "Content-Type": "text/javascript; charset=utf-8",
+        "Cache-Control": "private, no-store",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": null
+      }
+    },
+    {
+      "path": "/assets/app-PREVIOUS.js",
+      "status": 307,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": null,
+        "Cache-Control": "private, no-store",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": "/assets/app-H76SFBYB.js"
+      }
+    },
+    {
+      "path": "/assets/app-IINOLC3X.css",
+      "status": 200,
+      "bytes": 120588,
+      "sha256": "6726a49e847737c6bdb6eeff20e4e97ba3d017327e63533a7fa429b052450435",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Cache-Control": "private, max-age=31536000, immutable",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": null
+      }
+    },
+    {
+      "path": "/assets/app.css",
+      "status": 200,
+      "bytes": 120588,
+      "sha256": "6726a49e847737c6bdb6eeff20e4e97ba3d017327e63533a7fa429b052450435",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Cache-Control": "private, no-store",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": null
+      }
+    },
+    {
+      "path": "/assets/app-PREVIOUS.css",
+      "status": 307,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": null,
+        "Cache-Control": "private, no-store",
+        "X-IHF-Release": "cbd8544a229504e96ba5465a4b4a4b7945ef2c7026694f6664ce844cefaafd80",
+        "Location": "/assets/app-IINOLC3X.css"
+      }
+    }
+  ],
+  "verified": true,
+  "scope": "Hosted HTML, version and assets only. No customer-record reads or writes.",
+  "unauthenticated": [
+    {
+      "path": "/",
+      "status": 401,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Server": "envoy",
+        "Cache-Control": "no-store",
+        "Location": null,
+        "x-deny-reason": null,
+        "x-openai-request-id": null
+      }
+    },
+    {
+      "path": "/api/version",
+      "status": 401,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Server": "envoy",
+        "Cache-Control": "no-store",
+        "Location": null,
+        "x-deny-reason": null,
+        "x-openai-request-id": null
+      }
+    }
+  ]
+}
